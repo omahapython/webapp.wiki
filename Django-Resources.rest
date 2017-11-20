@@ -15,3 +15,17 @@ Django
 * https://www.djangopackages.com/
 
   * https://www.djangopackages.com/grids/g/cms/
+
+
+Cookiecutter
+**************
+| Src: https://github.com/audreyr/cookiecutter
+| PyPI: https://pypi.python.org/pypi/cookiecutter
+| Docs: https://cookiecutter.readthedocs.io/en/latest/
+
+cookiecutter-django
+=====================
+| Src: https://github.com/pydanny/cookiecutter-django
+
+- .gitignore: https://github.com/pydanny/cookiecutter-django/blob/master/%7B%7Bcookiecutter.project_slug%7D%7D/.gitignore
+- requirements.txt: https://github.com/pydanny/cookiecutter-django/tree/master/%7B%7Bcookiecutter.project_slug%7D%7D/requirements
